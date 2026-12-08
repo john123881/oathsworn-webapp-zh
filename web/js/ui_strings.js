@@ -439,7 +439,7 @@ STRINGS["zh"] = Object.assign(STRINGS["zh"] || {}, {
     "ui.save_locations_none":     "無",
     "ui.save_clues_label":        "線索",
     "ui.save_clue_n":             "線索 %s",
-    "ui.save_unvisited_deepwood": "未造訪的深林",
+    "ui.save_unvisited_deepwood": "未造訪的密林",
     // 章節選擇畫面中的章節副標題/標語
     "ui.tagline_1":  "道路蜿蜒延伸至黑暗森林深處...",
     "ui.tagline_2":  "在碎橡旅館下的聚會...",
